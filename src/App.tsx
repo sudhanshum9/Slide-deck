@@ -601,21 +601,6 @@ export default function App() {
             <ChevronRight className="w-6 h-6" />
           </button>
         </div>
-        
-        <div className="hidden md:flex items-center space-x-4 text-zinc-500 text-xs font-mono">
-          <span className="flex items-center">
-            <kbd className="px-2 py-1 bg-zinc-900 border border-zinc-800 rounded mr-2">←</kbd>
-            Prev
-          </span>
-          <span className="flex items-center">
-            <kbd className="px-2 py-1 bg-zinc-900 border border-zinc-800 rounded mr-2">→</kbd>
-            Next
-          </span>
-          <span className="flex items-center">
-            <kbd className="px-2 py-1 bg-zinc-900 border border-zinc-800 rounded mr-2">Space</kbd>
-            Next
-          </span>
-        </div>
       </footer>
     </div>
   );
