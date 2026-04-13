@@ -76,7 +76,7 @@ export default function App() {
           <div className="flex items-center space-x-4 text-zinc-500 font-mono text-sm">
             <span>5+ Years Experience</span>
             <span className="w-1 h-1 bg-zinc-700 rounded-full" />
-            <span>Python / Go / React / JavaScript</span>
+            <span>Python / React / JavaScript</span>
           </div>
         </div>
       )
